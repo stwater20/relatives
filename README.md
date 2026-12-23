@@ -27,4 +27,4 @@ PW_CHANNEL=chrome node tests/journey.cjs
 
 第三行需要先安裝 Playwright。GitHub Actions 驗證後發布靜態檔案。
 
-字型依 SIL Open Font License 使用，授權檔隨附在 assets。
+程式碼以 [MIT License](LICENSE) 釋出。`assets/work-sans.woff2` 字型依 SIL Open Font License 使用，授權檔在 `assets/work-license.txt`，不在 MIT 範圍內。台語詞目的漢字、台羅拼音和釋義出自教育部《臺灣台語常用詞辭典》，依創用 CC 姓名標示－禁止改作 3.0 臺灣授權使用，也不在 MIT 範圍內。
