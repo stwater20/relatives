@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- seo -->
+<title>這個親戚怎麼叫｜一步一步找出稱謂，附台語唸法</title>
+<meta name="description" content="從爸爸、媽媽、兄弟姊妹一步一步點過去，馬上知道親戚當面怎麼叫、跟別人怎麼提、台語怎麼唸。可以做成過年小抄，也能考自己十題。">
+<link rel="canonical" href="https://relatives.sectools.tw/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:site_name" content="這個親戚怎麼叫">
+<meta property="og:title" content="這個親戚怎麼叫｜一步一步找出稱謂，附台語唸法">
+<meta property="og:description" content="從爸爸、媽媽、兄弟姊妹一步一步點過去，馬上知道親戚當面怎麼叫、跟別人怎麼提、台語怎麼唸。可以做成過年小抄，也能考自己十題。">
+<meta property="og:url" content="https://relatives.sectools.tw/">
+<meta property="og:image" content="https://relatives.sectools.tw/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="這個親戚怎麼叫操作畫面">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="這個親戚怎麼叫｜一步一步找出稱謂，附台語唸法">
+<meta name="twitter:description" content="從爸爸、媽媽、兄弟姊妹一步一步點過去，馬上知道親戚當面怎麼叫、跟別人怎麼提、台語怎麼唸。可以做成過年小抄，也能考自己十題。">
+<meta name="twitter:image" content="https://relatives.sectools.tw/og-image.png">
+<meta name="twitter:image:alt" content="這個親戚怎麼叫操作畫面">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","@id":"https://relatives.sectools.tw/#app","name":"這個親戚怎麼叫","url":"https://relatives.sectools.tw/","description":"從爸爸、媽媽、兄弟姊妹一步一步點過去，馬上知道親戚當面怎麼叫、跟別人怎麼提、台語怎麼唸。可以做成過年小抄，也能考自己十題。","inLanguage":"zh-Hant-TW","applicationCategory":"ReferenceApplication","operatingSystem":"Web","featureList":["家譜圖找親戚稱謂","台語漢字與台羅拼音","用叫法反查關係","過年親戚小抄","十題稱謂測驗"],"image":"https://relatives.sectools.tw/og-image.png","isAccessibleForFree":true,"offers":{"@type":"Offer","price":0,"priceCurrency":"TWD"},"subjectOf":{"@type":"WebPage","@id":"https://relatives.sectools.tw/guide.html#page","url":"https://relatives.sectools.tw/guide.html"}}</script>
+<!-- /seo -->
+<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="app.css?v=04332b7255">
+<script src="viewport.js?v=70d6f8bbe1" defer></script><script src="avatars.js?v=115f820796" defer></script><script src="terms.js?v=b3ea859d0e" defer></script><script src="kin.js?v=b90d7090af" defer></script><script src="app.js?v=c3688df4b0" defer></script>
+</head><body>
+<header class="wrap"><h1><a class="brand" href="./"><img src="favicon.svg" width="40" height="40" alt="">這個親戚怎麼叫</a></h1>
+<div id="views" role="tablist" aria-label="功能"><button role="tab" id="tab-find" aria-controls="view-find" data-view="find">找稱謂</button><button role="tab" id="tab-sheet" aria-controls="view-sheet" data-view="sheet">我的小抄</button><button role="tab" id="tab-quiz" aria-controls="view-quiz" data-view="quiz">考考你</button></div>
+<nav><a href="guide.html">稱謂總表</a></nav></header>
+<main class="wrap">
+<section id="view-find" role="tabpanel" aria-labelledby="tab-find">
+ <div class="cols">
+  <div class="col">
+  <div class="tree">
+   <div class="treehead"><h2 id="pathText"></h2>
+    <div class="me" role="radiogroup" aria-label="我是男生或女生"><span aria-hidden="true">我是</span><button type="button" role="radio" data-me="m">男生</button><button type="button" role="radio" data-me="f">女生</button></div>
+    <div class="acts"><button type="button" id="undo">上一步</button><button type="button" id="reset">重來</button></div></div>
+   <div id="canvas" role="group" aria-label="家譜圖，點任何一個人可以回到那一步"></div>
+  </div>
+  <section class="steps" aria-labelledby="stepTitle"><h2 id="stepTitle"></h2><div id="steps"></div><p id="stepNote" class="note"></p></section>
+  </div>
+  <div class="col">
+  <section class="answer" aria-live="polite"><div id="answer"></div></section>
+  <section class="more">
+   <form id="searchForm" role="search"><label for="q">聽過叫法，不知道是誰？</label><input id="q" type="search" autocomplete="off" placeholder="例如：妗婆、連襟" maxlength="20"></form>
+   <div id="found" aria-live="polite"></div>
+   <h2 class="small">常卡住的親戚</h2><div id="examples" class="chips"></div>
+  </section>
+  </div>
+ </div>
+</section>
+<section id="view-sheet" role="tabpanel" aria-labelledby="tab-sheet" hidden><div id="sheet"></div></section>
+<section id="view-quiz" role="tabpanel" aria-labelledby="tab-quiz" hidden><div id="quiz"></div></section>
+</main>
+<footer class="wrap"><span>小抄只存在這個瀏覽器</span><a href="https://sectools.tw/tools/" target="_blank" rel="noopener">SecTools.tw ↗</a></footer>
+<div class="st-support"><a class="st-coffee" href="https://sectools.tw/support" target="_blank" rel="noopener noreferrer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h14v6a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6ZM17 10h2a3 3 0 0 1 0 6h-2M6 5V3m4 2V2m4 3V3"/></svg><span>小額贊助</span></a></div>
+<div id="toast" role="status" hidden></div>
+</body></html>
